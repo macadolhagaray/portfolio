@@ -504,3 +504,10 @@ html { scroll-padding-top: 84px; }
   .lift:hover, .folder:hover, .logo:hover, .brand-logo:hover,
   .card:hover .card__media img, .card:hover .card__media video, .masonry img:hover { transform: none; }
 }
+/* Very narrow screens (folded phones). */
+@media (max-width: 319px) {
+  .hero__title { font-size: 10vw; }
+  .nav__inner { flex-wrap: nowrap; }
+  .nav__brand { font-size: 19px; }
+  .nav__brand em { font-size: 20px; }
+}
