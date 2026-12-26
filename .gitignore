@@ -1,0 +1,6 @@
+# Copias viejas y herramientas: quedan solo en la computadora
+_archivo/
+build-media.ps1
+Thumbs.db
+desktop.ini
+.DS_Store

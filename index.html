@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Macarena Dolhagaray</title>
+<meta name="description" content="Portfolio de Macarena Dolhagaray, diseñadora gráfica en Buenos Aires: branding, redes, anuncios, email marketing, banners web y audiovisual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/styles.css?v=20261226m">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="#inicio" class="nav__brand">Macarena<span class="accent">.</span><em>Dolhagaray</em></a>
+    <button type="button" class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav__links" id="nav-menu">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#trabajo">Proyectos</a>
+      <a href="#contacto" class="btn-dark lift">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section id="inicio" class="hero wrap">
+    <p class="eyebrow"><span></span>Portfolio 2027</p>
+    <h1 class="hero__title">
+      <span class="hero__line hero__line--row">Hola, soy <img src="assets/img/maca.jpg" alt="Foto de Maca" class="hero__photo"> Maca.</span>
+      <span class="hero__line"><em class="accent">Diseñadora gráfica</em></span>
+      <span class="hero__line">en Buenos Aires.</span>
+    </h1>
+    <p class="hero__lead">Acá vas a encontrar una selección de proyectos que desarrollé para marcas de Argentina, México y Chile. Hay trabajos de branding, piezas para redes sociales y anuncios digitales, diseños para email marketing, banners web y contenido audiovisual.</p>
+  </section>
+
+  <section class="peek" aria-label="Algunos de mis trabajos">
+    <div class="marquee peek__track" id="peek"></div>
+  </section>
+
+  <section id="marcas" class="brands">
+    <div class="wrap stack-14">
+      <p class="eyebrow"><span></span>Marcas</p>
+      <h2 class="h2">Marcas con las que <em class="accent">trabajé</em>.</h2>
+    </div>
+    <div class="brands__band">
+      <div class="marquee marquee--fast brands__track" id="logos"></div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="about wrap">
+    <div class="about__top">
+      <div class="about__photo">
+        <img src="assets/img/maca.jpg" alt="Macarena Dolhagaray">
+        <svg class="spin" viewBox="0 0 100 100" aria-hidden="true"><g fill="#2F6690"><ellipse cx="50" cy="24" rx="13" ry="24"/><ellipse cx="50" cy="76" rx="13" ry="24"/><ellipse cx="24" cy="50" rx="24" ry="13"/><ellipse cx="76" cy="50" rx="24" ry="13"/><ellipse cx="31" cy="31" rx="13" ry="24" transform="rotate(-45 31 31)"/><ellipse cx="69" cy="69" rx="13" ry="24" transform="rotate(-45 69 69)"/><ellipse cx="69" cy="31" rx="13" ry="24" transform="rotate(45 69 31)"/><ellipse cx="31" cy="69" rx="13" ry="24" transform="rotate(45 31 69)"/></g></svg>
+      </div>
+      <div class="about__text">
+        <p class="eyebrow"><span></span>Sobre mí</p>
+        <h2 class="h2">Diseño para que <br>las marcas se&nbsp;<em class="accent">entiendan</em>.</h2>
+        <p class="about__bio">Soy diseñadora gráfica egresada de la Escuela Da Vinci y estoy cursando la Licenciatura en Diseño y Comunicación Transmedia en la Universidad FASTA. Me considero atenta, flexible y proactiva. Me encantan el contenido audiovisual, el storytelling y la fotografía.</p>
+      </div>
+    </div>
+    <div class="about__cols">
+      <div class="about__col">
+        <h3><span class="head-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/><path d="M3 12.5h18"/></svg></span>Experiencia</h3>
+        <div id="jobs" class="about__col"></div>
+      </div>
+      <div class="about__col">
+        <h3><span class="head-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3V11"/><path d="M21.5 9v5"/></svg></span>Formación</h3>
+        <div><p class="when">2026 — Actualidad</p><p class="what">Lic. en Diseño y Comunicación Transmedia, FASTA</p></div>
+        <div><p class="when">2023 — 2025</p><p class="what">Diseño Gráfico Artístico Digital, Escuela Da Vinci</p></div>
+      </div>
+      <div class="about__col">
+        <h3><span class="head-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H9l-4.5 3.5V17.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5z"/><path d="M7.5 10.5h9M7.5 13.5h6"/></svg></span>Contacto</h3>
+        <a href="mailto:macadolhagaray@gmail.com" class="strong-link" aria-label="Escribirme por mail">Mail ↗</a>
+        <a href="https://wa.me/5491159815918" class="strong-link" target="_blank" rel="noopener" aria-label="Escribirme por WhatsApp">WhatsApp ↗</a>
+        <a href="https://www.linkedin.com/in/macarena-dolhagaray/" class="strong-link" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.behance.net/macarendolhaga" class="strong-link" target="_blank" rel="noopener">Behance ↗</a>
+        <p class="when">Morón, Buenos Aires</p>
+      </div>
+    </div>
+    <div class="skills">
+      <h3>Herramientas</h3>
+      <ul class="skills__list" id="skills"></ul>
+      <div class="skills__extra">
+        <div class="skills__ai">
+          <p class="skills__label">Inteligencia artificial</p>
+          <ul class="skills__chips" id="skills-ai"></ul>
+        </div>
+        <p class="skills__note">Conocimientos de HTML5 y CSS3. Manejo de los productos de Google y de plataformas como Asana, Notion, Trello y Slack.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabajo" class="work wrap">
+    <div class="stack-14">
+      <p class="eyebrow"><span></span>Proyectos</p>
+      <h2 class="h2 h2--xl">Todo el <em class="accent">trabajo</em>.</h2>
+      <p class="muted">Abrí una carpeta por tipo de proyecto para ver los trabajos de ese tipo, o la de un cliente para ver su proyecto completo.</p>
+    </div>
+    <div class="filter">
+      <div class="filter__tabs" role="tablist" aria-label="Filtrar proyectos">
+        <button type="button" role="tab" class="filter__tab" id="tab-cat" data-mode="cat" aria-selected="true" aria-controls="folders">Por tipo de proyecto</button>
+        <button type="button" role="tab" class="filter__tab" id="tab-client" data-mode="client" aria-selected="false" aria-controls="folders" tabindex="-1">Por cliente</button>
+      </div>
+      <div class="folders" id="folders" role="tabpanel" aria-labelledby="tab-cat"></div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section id="contacto" class="contact wrap">
+    <div class="contact__card">
+      <h2 class="contact__title">Gracias por <em class="pink">pasar</em>.</h2>
+      <p class="contact__lead">Si querés que trabajemos juntos, escribime.</p>
+      <div class="contact__actions">
+        <a href="mailto:macadolhagaray@gmail.com" class="pill pill--light lift">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
+          macadolhagaray@gmail.com
+        </a>
+        <a href="https://wa.me/5491159815918" class="pill pill--light lift" target="_blank" rel="noopener" aria-label="WhatsApp: 11 5981 5918">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 20.4l1.2-4.3a8.6 8.6 0 1 1 3.3 3.2z"/><path d="M9.2 8.3c.3-.4.8-.4 1 0l.8 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.8c.4.2.4.7 0 1l-.7.7c-.5.5-1.3.6-2 .3-2-.9-3.6-2.5-4.5-4.5-.3-.7-.2-1.5.3-2z"/></svg>
+          11 5981 5918
+        </a>
+        <a href="https://www.linkedin.com/in/macarena-dolhagaray/" class="pill pill--outline lift" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.behance.net/macarendolhaga" class="pill pill--outline lift" target="_blank" rel="noopener">Behance</a>
+      </div>
+    </div>
+    <footer class="footer"><span>Maca. © 2027</span><span>Diseñadora gráfica · Buenos Aires</span></footer>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__head">
+      <div class="modal__intro">
+        <p class="kicker" id="modal-project"></p>
+        <h3 class="modal__title" id="modal-title"></h3>
+        <p class="modal__long" id="modal-long"></p>
+        <p class="modal__aporte"><strong>Mi aporte:</strong> <span id="modal-aporte"></span></p>
+        <a class="modal__ig" id="modal-ig" target="_blank" rel="noopener" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg>Ver Instagram</a>
+      </div>
+      <button type="button" class="close-btn" id="modal-close" aria-label="Cerrar">×</button>
+    </div>
+    <div id="modal-sections" class="modal__sections"></div>
+  </div>
+</div>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Pieza ampliada" tabindex="-1" hidden>
+  <img alt="" id="zoom-img">
+  <button type="button" class="zoom__btn zoom__close" id="zoom-close" aria-label="Cerrar">×</button>
+  <button type="button" class="zoom__btn zoom__nav zoom__nav--prev" id="zoom-prev" aria-label="Anterior">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button type="button" class="zoom__btn zoom__nav zoom__nav--next" id="zoom-next" aria-label="Siguiente">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <p class="zoom__count" id="zoom-count" aria-live="polite"></p>
+</div>
+
+<script src="js/media.js?v=20261226m"></script>
+<script src="js/textos.js?v=20261226m"></script>
+<script src="js/data.js?v=20261226m"></script>
+<script src="js/app.js?v=20261226m"></script>
+</body>
+</html>
